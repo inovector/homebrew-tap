@@ -5,21 +5,21 @@
 class Mixpost < Formula
   desc "Command line client for the Mixpost API"
   homepage "https://mixpost.app"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_darwin_amd64.tar.gz"
-      sha256 "be81fb9c0ab5b5f088c2a29dcc893bc71317b4862e62b4d602b3f2d0786627da"
+      url "https://github.com/inovector/mixpost-cli/releases/download/v0.5.0/mixpost_0.5.0_darwin_amd64.tar.gz"
+      sha256 "89ea86a823c5fa5c941f1ddd21a7073095902787f782887e780b591182d3de54"
 
       define_method(:install) do
         bin.install "mixpost"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_darwin_arm64.tar.gz"
-      sha256 "c6fdd77f4c293c505fc3116a10243dc9380b385ffcbc02edb417ef72c23fb5e1"
+      url "https://github.com/inovector/mixpost-cli/releases/download/v0.5.0/mixpost_0.5.0_darwin_arm64.tar.gz"
+      sha256 "ad7db19ac7ac301c8c6ff04501d46d89ec82bd6aba3a66095181c5f0f504c099"
 
       define_method(:install) do
         bin.install "mixpost"
@@ -29,15 +29,15 @@ class Mixpost < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_linux_amd64.tar.gz"
-      sha256 "7b06b29c57f2352b38979c539b5b3f70c87420fe42f29be5dfcb051a777e9716"
+      url "https://github.com/inovector/mixpost-cli/releases/download/v0.5.0/mixpost_0.5.0_linux_amd64.tar.gz"
+      sha256 "89b61662c6aaa03acc0e9887352b798b66c0675a933f94f781797a73da1cfcd0"
       define_method(:install) do
         bin.install "mixpost"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/inovector/mixpost-cli/releases/download/v0.4.0/mixpost_0.4.0_linux_arm64.tar.gz"
-      sha256 "70db4042a5d0780024925695febdb666542e71748594455fb7f6049e79b43210"
+      url "https://github.com/inovector/mixpost-cli/releases/download/v0.5.0/mixpost_0.5.0_linux_arm64.tar.gz"
+      sha256 "efc3a489bf220b60e62a5afdd419995105cbc4db51600ad60c7c2ba04c328d10"
       define_method(:install) do
         bin.install "mixpost"
       end
